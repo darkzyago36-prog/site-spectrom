@@ -1,0 +1,6 @@
+{
+  "name": "Spectrom SMP — Loja Oficial",
+  "description": "Loja oficial do servidor Spectrom SMP com VIPs, tags, cosméticos, kits, dinheiro in-game e pagamento via Pix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
